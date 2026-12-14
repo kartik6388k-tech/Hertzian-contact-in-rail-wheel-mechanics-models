@@ -1,0 +1,14 @@
+# Ansys result file (too large for GitHub, recreate with Solve)
+ana_files/dp0/SYS/MECH/file.rst
+*.rst
+
+# Ansys temporary / backup files
+_ProjectScratch/
+.ana_files.backup/
+ana_files/.lock
+*.lock
+ana_files/dp0/SYS/MECH/cleanup-ansys-*.bat
+
+# Other
+__pycache__/
+Screen Recording*.mp4

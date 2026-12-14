@@ -1,0 +1,3182 @@
+
+ Ansys Mechanical Enterprise Academic Student      
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2026 R1          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.           *
+ * All rights reserved.                                        *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2026 R1 
+     
+ Point Releases and Patches installed:   
+     
+ Ansys, Inc. License Manager 2026 R1 
+ Discovery (full install) 2026 R1
+ Core WB Files 2026 R1   
+ optiSLang Core UI 2026 R1   
+ CFX (includes CFD-Post) 2026 R1 
+ Chemkin 2026 R1 
+ EnSight 2026 R1 
+ FENSAP-ICE 2026 R1  
+ Fluent (includes CFD-Post) 2026 R1  
+ Polyflow (includes CFD-Post) 2026 R1
+ Forte (includes EnSight) 2026 R1
+ Rocky 2026 R1   
+ TurboGrid 2026 R1   
+ ACIS Geometry Interface 2026 R1 
+ AutoCAD Geometry Interface 2026 R1  
+ Catia, Version 4 Geometry Interface 2026 R1 
+ Catia, Version 5 Geometry Interface 2026 R1 
+ Catia, Version 6 Geometry Interface 2026 R1 
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1
+ Creo Parametric Geometry Interface 2026 R1  
+ Inventor Geometry Interface 2026 R1 
+ JTOpen Geometry Interface 2026 R1   
+ NX Geometry Interface 2026 R1   
+ Parasolid Geometry Interface  2026 R1   
+ Solid Edge Geometry Interface 2026 R1   
+ SOLIDWORKS Geometry Interface 2026 R1   
+ Speos 2026 R1   
+ SpaceClaim 2026 R1  
+ Speos RPC 2026 R1   
+ Zemax OpticStudio 2026 R1   
+ Dynamic Reporting 2026 R1   
+ Aqwa 2026 R1
+ Autodyn 2026 R1 
+ Material Calibration App 2026 R1
+ Mechanical Products 2026 R1 
+ Motion 2026 R1  
+ Academic Student 2026 R1
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = F:\railway_stress\_ProjectScratch\Scr716D\dummy.dat
+  OUTPUT FILE NAME             = F:\railway_stress\_ProjectScratch\Scr716D\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2026 R1              BUILD= 26.1      UP20260202   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  08:01:34  DEC 14, 2026  Elapsed Time=       0.172
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            ELAPSED TIME =       5.631   TIME= 08:01:34
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.157002769E-02
+
+ TITLE= 
+ ana--Static Structural (A5)                                                   
+
+  ACT Extensions:
+      LSDYNA, 2026.1
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+      ANSYSMotion, 2026.1
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR(1) = F:\railway_stress\_ProjectScratch\Scr716D\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR(1) = F:\railway_stress\ana_files\dp0\SYS\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR(1) = F:\railway_stress\ana_files\user_files\
+ --- Data in consistent NMM units. See Solving Units in the help system for more
+
+ MPA UNITS SPECIFIED FOR INTERNAL    
+  LENGTH      = MILLIMETERS (mm)
+  MASS        = TONNE (Mg)
+  TIME        = SECONDS (sec)
+  TEMPERATURE = CELSIUS (C)
+  TOFFSET     = 273.0
+  FORCE       = NEWTON (N)
+  HEAT        = MILLIJOULES (mJ)
+
+ INPUT  UNITS ARE ALSO SET TO MPA 
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   08:01:34  DEC 14, 2026 Elapsed Time=      5.655
+
+ ana--Static Structural (A5)                                                   
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+ *********** Send User Defined Coordinate System(s) ***********
+ *********** Nodes for the whole assembly ***********
+ *********** Nodes for all Remote Points ***********
+ *********** Elements for Body 1 'profilUIC60|Pad.1' ***********
+ *********** Elements for Body 2 'wheel.prt.prt|Scale1' ***********
+ *********** Elements for Body 3 'Part3|Boss-Extrude1' ***********
+ *********** Elements for Body 4 'Part3|Boss-Extrude1' ***********
+ *********** Elements for Body 5 'Part3|Boss-Extrude1' ***********
+ *********** Elements for Body 6 'profilUIC60|Pad.1' ***********
+ *********** Set Reference Temperature ***********
+ *********** Send Materials ***********
+ *********** Create Contact "Frictional - wheel.prt.prt|Scale1 To profilUIC60|Pa
+             Real Constant Set For Above Contact Is 8 & 7
+ *********** Create Contact "Frictional - wheel.prt.prt|Scale1 To profilUIC60|Pa
+             Real Constant Set For Above Contact Is 10 & 9
+ *********** Create Contact "Bonded - profilUIC60|Pad.1 To Part3|Boss-Extrude1" 
+             Real Constant Set For Above Contact Is 12 & 11
+ *********** Create Contact "Contact Region" ***********
+             Real Constant Set For Above Contact Is 14 & 13
+ *********** Create Contact "Contact Region 2" ***********
+             Real Constant Set For Above Contact Is 16 & 15
+ *********** Create Contact "Contact Region 3" ***********
+             Real Constant Set For Above Contact Is 18 & 17
+ *********** Create Contact "Contact Region 4" ***********
+             Real Constant Set For Above Contact Is 20 & 19
+ *********** Create Contact "Contact Region 5" ***********
+             Real Constant Set For Above Contact Is 22 & 21
+ *********** Create Contact "Contact Region 6" ***********
+             Real Constant Set For Above Contact Is 24 & 23
+ *********** Create Contact "Contact Region 7" ***********
+             Real Constant Set For Above Contact Is 26 & 25
+ *********** Create Contact "Contact Region 8" ***********
+             Real Constant Set For Above Contact Is 28 & 27
+ *********** Create Contact "Contact Region" ***********
+             Real Constant Set For Above Contact Is 30 & 29
+ *********** Create Contact "Contact Region 2" ***********
+             Real Constant Set For Above Contact Is 32 & 31
+ *********** Create Contact "Contact Region 3" ***********
+             Real Constant Set For Above Contact Is 34 & 33
+ *********** Create Contact "Contact Region 4" ***********
+             Real Constant Set For Above Contact Is 36 & 35
+ *********** Create Contact "Contact Region 5" ***********
+             Real Constant Set For Above Contact Is 38 & 37
+ *********** Create Contact "Contact Region 6" ***********
+             Real Constant Set For Above Contact Is 40 & 39
+ *********** Create Contact "Contact Region 7" ***********
+             Real Constant Set For Above Contact Is 42 & 41
+ *********** Create Contact "Contact Region 8" ***********
+             Real Constant Set For Above Contact Is 44 & 43
+ *********** Create Contact "Contact Region" ***********
+             Real Constant Set For Above Contact Is 46 & 45
+ *********** Create Contact "Contact Region 2" ***********
+             Real Constant Set For Above Contact Is 48 & 47
+ *********** Create Contact "Contact Region 3" ***********
+             Real Constant Set For Above Contact Is 50 & 49
+ *********** Create Contact "Contact Region 4" ***********
+             Real Constant Set For Above Contact Is 52 & 51
+ *********** Create Contact "Contact Region 5" ***********
+             Real Constant Set For Above Contact Is 54 & 53
+ *********** Create Contact "Contact Region 6" ***********
+             Real Constant Set For Above Contact Is 56 & 55
+ *********** Create Contact "Contact Region 7" ***********
+             Real Constant Set For Above Contact Is 58 & 57
+ *********** Create Contact "Contact Region 8" ***********
+             Real Constant Set For Above Contact Is 60 & 59
+ *********** Fixed Supports ***********
+ *********** Create Elastic Support ***********
+ *********** Create Elastic Support ***********
+ *********** Create Remote Point "Internal Remote Point" ***********
+ *********** Define Force Using Surface Effect Elements ***********
+ *********** Construct Remote Displacement ***********
+ *** Create a component for all remote displacements ***
+ *********** Construct Weak Springs, Prototype 1 ***********
+ *********** Construct Weak Springs, Prototype 2 ***********
+ *********** Construct Weak Springs, Prototype 3 ***********
+ *********** Construct Weak Springs, Prototype 4 ***********
+ *********** Construct Weak Springs, Prototype 5 ***********
+ *********** Construct Weak Springs, Prototype 6 ***********
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         6.562
+
+
+ --- Number of total nodes = 28448
+ --- Number of contact elements = 19475
+ --- Number of spring elements = 144
+ --- Number of bearing elements = 0
+ --- Number of solid elements = 83808
+ --- Number of condensed parts = 0
+ --- Number of total elements = 103428
+
+ *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.182484028E-02
+ ****************************************************************************
+ *************************    SOLUTION       ********************************
+ ****************************************************************************
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A STATIC ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ LARGE DEFORMATION ANALYSIS
+
+ PARAMETER _THICKRATIO =     1.000000000    
+
+ USE PRECONDITIONED CONJUGATE GRADIENT SOLVER
+  CONVERGENCE TOLERANCE = 1.00000E-08
+  MAXIMUM ITERATION     = NumNode*DofPerNode*  1.0000    
+
+ USE THE FULL NEWTON-RAPHSON OPTION FOR  ALL DEGREES OF FREEDOM
+   WITH UNSYMMETRIC SOLVER
+   AND USE THE DEFAULT ADAPTIVE DESCENT OPTION
+
+ CONTACT INFORMATION PRINTOUT LEVEL       1
+
+ DO NOT COMBINE ELEMENT MATRIX FILES (.emat) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ DO NOT COMBINE ELEMENT SAVE DATA FILES (.esav) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ NLDIAG: Nonlinear diagnostics CONT option is set to ON. 
+         Writing frequency : each ITERATION.
+
+ DEFINE RESTART CONTROL FOR LOADSTEP LAST
+ AT FREQUENCY OF LAST AND NUMBER FOR OVERWRITE IS   -1
+
+ DELETE RESTART FILES OF ENDSTEP
+ ****************************************************
+ ******************* SOLVE FOR LS 1 OF 1 ****************
+
+ SELECT       FOR ITEM=TYPE COMPONENT=    
+  IN RANGE        65 TO         65 STEP          1
+
+       2205  ELEMENTS (OF     103428  DEFINED) SELECTED BY  ESEL  COMMAND.
+
+ SELECT      ALL NODES HAVING ANY ELEMENT IN ELEMENT SET.
+
+       1414 NODES (OF      28448  DEFINED) SELECTED FROM
+     2205 SELECTED ELEMENTS BY NSLE COMMAND.
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL SELECTED ELEMENTS  LKEY =  1   KVAL = 1
+     VALUES =     0.0000         0.0000         0.0000         0.0000    
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL SELECTED ELEMENTS  LKEY =  2   KVAL = 1
+     VALUES =   -0.24863E-03   -0.24863E-03   -0.24863E-03   -0.24863E-03
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL SELECTED ELEMENTS  LKEY =  3   KVAL = 1
+     VALUES =     0.0000         0.0000         0.0000         0.0000    
+
+ ALL SELECT   FOR ITEM=NODE COMPONENT=    
+  IN RANGE         1 TO      28448 STEP          1
+
+      28448  NODES (OF      28448  DEFINED) SELECTED BY NSEL  COMMAND.
+
+ ALL SELECT   FOR ITEM=ELEM COMPONENT=    
+  IN RANGE         1 TO     129427 STEP          1
+
+     103428  ELEMENTS (OF     103428  DEFINED) SELECTED BY  ESEL  COMMAND.
+
+ SPECIFIED CONSTRAINT UY   FOR SELECTED NODES        28304 TO       28304 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT UZ   FOR SELECTED NODES        28304 TO       28304 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT ROTX FOR SELECTED NODES        28304 TO       28304 BY           1
+ REAL= 3.490658504E-03   IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT ROTY FOR SELECTED NODES        28304 TO       28304 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ SPECIFIED CONSTRAINT ROTZ FOR SELECTED NODES        28304 TO       28304 BY           1
+ REAL= 1.902408885E-02   IMAG=  0.00000000    
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE AUTOMATIC TIME STEPPING THIS LOAD STEP
+
+ USE      20 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE    100 SUBSTEPS AS A MAXIMUM
+   USE     10 SUBSTEPS AS A MINIMUM
+
+ TIME=  1.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *** NOTE ***                            ELAPSED TIME =       6.653   TIME= 08:01:35
+ The automatic domain decomposition logic has selected the MESH domain   
+ decomposition method with 4 processes per solution.                     
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         ELAPSED TIME =       7.052   TIME= 08:01:36
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         ELAPSED TIME =       7.171   TIME= 08:01:36
+ SOLID185 wedges are recommended only in regions of relatively low       
+ stress gradients.                                                       
+
+ *** WARNING ***                         ELAPSED TIME =       7.190   TIME= 08:01:36
+ Meshes made up of 10 percent or more of SOLID185 tetrahedra are not     
+ recommended.                                                            
+
+ *** NOTE ***                            ELAPSED TIME =       7.353   TIME= 08:01:36
+ The model data was checked and warning messages were found.             
+  Please review output or errors file (                                  
+ F:\railway_stress\_ProjectScratch\Scr716D\file0.err ) for these         
+ warning messages.                                                       
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         2 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         3 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         4 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         5 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         6 IS SOLID185. IT IS ASSOCIATED WITH LINEAR MATERIALS ONLY
+ AND POISSON'S RATIO IS NOT GREATER THAN 0.49. KEYOPT(2)=3 IS SUGGESTED AND
+ HAS BEEN RESET.
+  KEYOPT(1-12)=    0    3    0    0    0    0    0    0    0    0    0    0
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   08:01:36  DEC 14, 2026 Elapsed Time=      7.444
+
+ ana--Static Structural (A5)                                                   
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ   ROTX ROTY ROTZ
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .STATIC (STEADY-STATE)
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   NONLINEAR GEOMETRIC EFFECTS . . . . . . . . . .ON
+   EQUATION SOLVER OPTION. . . . . . . . . . . . .PCG                
+      TOLERANCE. . . . . . . . . . . . . . . . . . 1.00000E-08
+   NEWTON-RAPHSON OPTION . . . . . . . . . . . . .FULL UNSYMMETRIC 
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .UNSYMMETRIC
+
+ *** WARNING ***                         ELAPSED TIME =       7.545   TIME= 08:01:36
+ Material number 61 (used by element 119786) should normally have at     
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** NOTE ***                            ELAPSED TIME =       7.599   TIME= 08:01:36
+ The step data was checked and warning messages were found.              
+  Please review output or errors file (                                  
+ F:\railway_stress\_ProjectScratch\Scr716D\file0.err ) for these         
+ warning messages.                                                       
+
+ *** NOTE ***                            ELAPSED TIME =       7.763   TIME= 08:01:36
+ Internal nodes from 28449 to 28449 are created.                         
+ 1 internal nodes are used for handling degrees of freedom on pilot      
+ nodes of rigid target surfaces.                                         
+
+ *** NOTE ***                            ELAPSED TIME =       7.998   TIME= 08:01:36
+ Internal nodes from 28449 to 28449 are created.                         
+ 1 internal nodes are used for handling degrees of freedom on pilot      
+ nodes of rigid target surfaces.                                         
+ *WARNING*: Some MPC/Lagrange based elements (e.g.114182) in real        
+ constant set 11 overlap with other MPC/Lagrange based elements          
+ (e.g.115413) in real constant set 19 which can cause overconstraint.    
+
+ *** NOTE ***                            ELAPSED TIME =       8.736   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 7 and contact element type 7 has been set up.  The         
+ companion pair has real constant set ID 8.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Contact algorithm: Augmented Lagrange method
+ Contact detection at: Gauss integration point
+ Contact stiffness factor FKN                  1.0000    
+ The resulting initial contact stiffness      0.20462E+06
+ Default penetration tolerance factor FTOLN   0.10000    
+ The resulting penetration tolerance           2.0037    
+ Max. initial friction coefficient MU         0.30000    
+ Default tangent stiffness factor FKT          1.0000    
+ Default elastic slip factor SLTOL            0.10000E-01
+ The resulting elastic slip tolerance         0.29809    
+ Update contact stiffness at each iteration
+ Default Max. friction stress TAUMAX          0.10000E+21
+ Average contact surface length                29.809    
+ Average contact pair depth                    20.037    
+ Average target surface length                 24.622    
+ User defined pinball region PINB              20.000    
+ Auto contact offset used to close gap        0.36546    
+ Initial penetration is excluded.
+
+ *** NOTE ***                            ELAPSED TIME =       8.736   TIME= 08:01:37
+ Min.  Initial gap 0.361839968 was detected between contact element      
+ 111406 and target element 111835.                                       
+ Contact is detected due to initial settings.                            
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.737   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 8 and contact element type 7 has been set up.  The         
+ companion pair has real constant set ID 7.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Contact algorithm: Augmented Lagrange method
+ Contact detection at: Gauss integration point
+ Contact stiffness factor FKN                  1.0000    
+ The resulting initial contact stiffness      0.20462E+06
+ Default penetration tolerance factor FTOLN   0.10000    
+ The resulting penetration tolerance           1.6859    
+ Max. initial friction coefficient MU         0.30000    
+ Default tangent stiffness factor FKT          1.0000    
+ Default elastic slip factor SLTOL            0.10000E-01
+ The resulting elastic slip tolerance         0.25821    
+ Update contact stiffness at each iteration
+ Default Max. friction stress TAUMAX          0.10000E+21
+ Average contact surface length                25.821    
+ Average contact pair depth                    16.859    
+ Average target surface length                 29.556    
+ User defined pinball region PINB              20.000    
+ Auto contact offset used to close gap        0.35799    
+ Initial penetration is excluded.
+
+ *** NOTE ***                            ELAPSED TIME =       8.737   TIME= 08:01:37
+ Min.  Initial gap 0.354449471 was detected between contact element      
+ 111623 and target element 110591.                                       
+ Contact is detected due to initial settings.                            
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.737   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 9 and contact element type 9 has been set up.  The         
+ companion pair has real constant set ID 10.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Contact algorithm: Augmented Lagrange method
+ Contact detection at: Gauss integration point
+ Contact stiffness factor FKN                  1.0000    
+ The resulting initial contact stiffness      0.21037E+06
+ Default penetration tolerance factor FTOLN   0.10000    
+ The resulting penetration tolerance           1.9489    
+ Max. initial friction coefficient MU         0.30000    
+ Default tangent stiffness factor FKT          1.0000    
+ Default elastic slip factor SLTOL            0.10000E-01
+ The resulting elastic slip tolerance         0.30221    
+ Update contact stiffness at each iteration
+ Default Max. friction stress TAUMAX          0.10000E+21
+ Average contact surface length                30.221    
+ Average contact pair depth                    19.489    
+ Average target surface length                 24.622    
+ User defined pinball region PINB              20.000    
+ Auto contact offset used to close gap        0.46338    
+ Initial penetration is excluded.
+
+ *** NOTE ***                            ELAPSED TIME =       8.737   TIME= 08:01:37
+ Min.  Initial gap 0.458787501 was detected between contact element      
+ 113325 and target element 113807.                                       
+ Contact is detected due to initial settings.                            
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 10 and contact element type 9 has been set up.  The        
+ companion pair has real constant set ID 9.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Contact algorithm: Augmented Lagrange method
+ Contact detection at: Gauss integration point
+ Contact stiffness factor FKN                  1.0000    
+ The resulting initial contact stiffness      0.21037E+06
+ Default penetration tolerance factor FTOLN   0.10000    
+ The resulting penetration tolerance           1.7541    
+ Max. initial friction coefficient MU         0.30000    
+ Default tangent stiffness factor FKT          1.0000    
+ Default elastic slip factor SLTOL            0.10000E-01
+ The resulting elastic slip tolerance         0.25821    
+ Update contact stiffness at each iteration
+ Default Max. friction stress TAUMAX          0.10000E+21
+ Average contact surface length                25.821    
+ Average contact pair depth                    17.541    
+ Average target surface length                 29.971    
+ User defined pinball region PINB              20.000    
+ Auto contact offset used to close gap        0.39350    
+ Initial penetration is excluded.
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Min.  Initial gap 0.389600367 was detected between contact element      
+ 113595 and target element 112233.                                       
+ Contact is detected due to initial settings.                            
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 11 and contact element type 11 has been set up.  The       
+ companion pair has real constant set ID 12.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 114469&118674) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                28.886    
+ Average contact pair depth                    15.465    
+ Average target surface length                 61.055    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.8661    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Max.  Initial penetration 1.421085472E-14 was detected between contact  
+ element 114219 and target element 114576.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.738   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 12 and contact element type 11 has been set up.  The       
+ companion pair has real constant set ID 11.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.739   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                61.387    
+ Average contact pair depth                    32.268    
+ Average target surface length                 28.299    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.0669    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.739   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 114472 and target element 113904.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.739   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 13 and contact element type 13 has been set up.  The       
+ companion pair has real constant set ID 14.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.739   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 114757&118161) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 30.790    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.739   TIME= 08:01:37
+ Min.  Initial gap 0.474770395 was detected between contact element      
+ 114724 and target element 114885.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.7699347 has been detected between contact element 
+ 114722 and target element 114893.                                       
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ *WARNING*: The detected geometric gap/penetration is close to the pair  
+ based pinball.  Please verify the pinball radius carefully.             
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.740   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 14 and contact element type 13 has been set up.  The       
+ companion pair has real constant set ID 13.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.740   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.049    
+ Average contact pair depth                    20.338    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.0845    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.740   TIME= 08:01:37
+ Min.  Initial gap 0.210029965 was detected between contact element      
+ 114777 and target element 114712.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 3.88720982 has been detected between contact        
+ element 114769 and target element 114688.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.740   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 15 and contact element type 15 has been set up.  The       
+ companion pair has real constant set ID 16.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.740   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 115071&118475) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                27.465    
+ Average contact pair depth                    14.021    
+ Average target surface length                 52.142    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.5052    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Max.  Initial penetration 2.066448194E-14 was detected between contact  
+ element 115037 and target element 115114.                               
+  
+ Max.  Geometric gap 3.15322053 has been detected between contact        
+ element 114988 and target element 115108.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 16 and contact element type 15 has been set up.  The       
+ companion pair has real constant set ID 15.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.940    
+ Average contact pair depth                    35.243    
+ Average target surface length                 26.778    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8107    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Max.  Initial penetration 7.188416662E-15 was detected between contact  
+ element 115075 and target element 114936.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 17 and contact element type 17 has been set up.  The       
+ companion pair has real constant set ID 18.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 115279&118683) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                26.290    
+ Average contact pair depth                    14.681    
+ Average target surface length                 48.968    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6701    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.741   TIME= 08:01:37
+ Max.  Initial penetration 1.992629348E-14 was detected between contact  
+ element 115229 and target element 115327.                               
+  
+ Max.  Geometric gap 2.01300075 has been detected between contact        
+ element 115211 and target element 115330.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 18 and contact element type 17 has been set up.  The       
+ companion pair has real constant set ID 17.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                49.592    
+ Average contact pair depth                    36.643    
+ Average target surface length                 25.761    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.1607    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Max.  Initial penetration 1.72683111E-14 was detected between contact   
+ element 115280 and target element 115157.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 19 and contact element type 19 has been set up.  The       
+ companion pair has real constant set ID 20.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 115475&118879) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                31.011    
+ Average contact pair depth                    12.825    
+ Average target surface length                 52.012    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.2063    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Max.  Initial penetration 1.528235631E-14 was detected between contact  
+ element 115444 and target element 115518.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 115406 and target element 115531.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 20 and contact element type 19 has been set up.  The       
+ companion pair has real constant set ID 19.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.834    
+ Average contact pair depth                    35.238    
+ Average target surface length                 29.072    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8094    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Max.  Initial penetration 3.552713679E-15 was detected between contact  
+ element 115486 and target element 115378.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.742   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 21 and contact element type 21 has been set up.  The       
+ companion pair has real constant set ID 22.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.335    
+ Average contact pair depth                    20.777    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.1942    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Min.  Initial gap 0.209793104 was detected between contact element      
+ 115629 and target element 115743.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 2.85033148 has been detected between contact        
+ element 115619 and target element 115728.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 22 and contact element type 21 has been set up.  The       
+ companion pair has real constant set ID 21.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 115710&119114) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 31.043    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Min.  Initial gap 0.580325112 was detected between contact element      
+ 115690 and target element 115568.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.15390125 has been detected between contact        
+ element 115676 and target element 115564.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 23 and contact element type 23 has been set up.  The       
+ companion pair has real constant set ID 24.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 27.286    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 115795 and target element 115943.                               
+  
+ Max.  Geometric gap 2.65537387 has been detected between contact        
+ element 115779 and target element 115977.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 24 and contact element type 23 has been set up.  The       
+ companion pair has real constant set ID 23.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.743   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 115895&119299) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                27.979    
+ Average contact pair depth                    13.676    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.4191    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Max.  Initial penetration 2.368831426E-14 was detected between contact  
+ element 115862 and target element 115763.                               
+  
+ Max.  Geometric gap 3.14567483 has been detected between contact        
+ element 115811 and target element 115754.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 25 and contact element type 25 has been set up.  The       
+ companion pair has real constant set ID 26.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                48.240    
+ Average contact pair depth                    36.038    
+ Average target surface length                 25.667    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.0095    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 116018 and target element 116148.                               
+  
+ Max.  Geometric gap 2.65537383 has been detected between contact        
+ element 116008 and target element 116168.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 26 and contact element type 25 has been set up.  The       
+ companion pair has real constant set ID 25.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 116102&119506) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                26.195    
+ Average contact pair depth                    14.748    
+ Average target surface length                 47.866    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6870    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Max.  Initial penetration 1.940836967E-14 was detected between contact  
+ element 116054 and target element 116005.                               
+  
+ Max.  Geometric gap 2.01300076 has been detected between contact        
+ element 116034 and target element 116007.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 27 and contact element type 27 has been set up.  The       
+ companion pair has real constant set ID 28.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.744   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 29.057    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 116204 and target element 116329.                               
+  
+ Max.  Geometric gap 2.65537385 has been detected between contact        
+ element 116203 and target element 116374.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 28 and contact element type 27 has been set up.  The       
+ companion pair has real constant set ID 27.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Certain contact elements (for example 116306&119710) overlap 
+ each other.  Overconstraint may occur.                                  
+ Average contact surface length                31.001    
+ Average contact pair depth                    12.778    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.1945    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Max.  Initial penetration 8.106322822E-15 was detected between contact  
+ element 116275 and target element 116187.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 116234 and target element 116197.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 29 and contact element type 29 has been set up.  The       
+ companion pair has real constant set ID 30.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 13).                                                                    
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 30.790    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Min.  Initial gap 0.474770395 was detected between contact element      
+ 116426 and target element 116587.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.7699347 has been detected between contact element 
+ 116424 and target element 116595.                                       
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ *WARNING*: The detected geometric gap/penetration is close to the pair  
+ based pinball.  Please verify the pinball radius carefully.             
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 30 and contact element type 29 has been set up.  The       
+ companion pair has real constant set ID 29.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.745   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.049    
+ Average contact pair depth                    20.338    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.0845    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Min.  Initial gap 0.210029965 was detected between contact element      
+ 116479 and target element 116414.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 3.88720982 has been detected between contact        
+ element 116471 and target element 116390.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 31 and contact element type 31 has been set up.  The       
+ companion pair has real constant set ID 32.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 15).                                                                    
+ Average contact surface length                27.465    
+ Average contact pair depth                    14.021    
+ Average target surface length                 52.142    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.5052    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Max.  Initial penetration 2.066448194E-14 was detected between contact  
+ element 116739 and target element 116816.                               
+  
+ Max.  Geometric gap 3.15322053 has been detected between contact        
+ element 116690 and target element 116810.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 32 and contact element type 31 has been set up.  The       
+ companion pair has real constant set ID 31.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.746   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.940    
+ Average contact pair depth                    35.243    
+ Average target surface length                 26.778    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8107    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Max.  Initial penetration 7.188416662E-15 was detected between contact  
+ element 116777 and target element 116638.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 33 and contact element type 33 has been set up.  The       
+ companion pair has real constant set ID 34.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 17).                                                                    
+ Average contact surface length                26.290    
+ Average contact pair depth                    14.681    
+ Average target surface length                 48.968    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6701    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Max.  Initial penetration 1.992629348E-14 was detected between contact  
+ element 116931 and target element 117029.                               
+  
+ Max.  Geometric gap 2.01300075 has been detected between contact        
+ element 116913 and target element 117032.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 34 and contact element type 33 has been set up.  The       
+ companion pair has real constant set ID 33.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.747   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                49.592    
+ Average contact pair depth                    36.643    
+ Average target surface length                 25.761    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.1607    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Max.  Initial penetration 1.72683111E-14 was detected between contact   
+ element 116982 and target element 116859.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 35 and contact element type 35 has been set up.  The       
+ companion pair has real constant set ID 36.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 19).                                                                    
+ Average contact surface length                31.011    
+ Average contact pair depth                    12.825    
+ Average target surface length                 52.012    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.2063    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Max.  Initial penetration 1.528235631E-14 was detected between contact  
+ element 117146 and target element 117220.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 117108 and target element 117233.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 36 and contact element type 35 has been set up.  The       
+ companion pair has real constant set ID 35.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.748   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.834    
+ Average contact pair depth                    35.238    
+ Average target surface length                 29.072    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8094    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Max.  Initial penetration 3.552713679E-15 was detected between contact  
+ element 117188 and target element 117080.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 37 and contact element type 37 has been set up.  The       
+ companion pair has real constant set ID 38.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.335    
+ Average contact pair depth                    20.777    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.1942    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Min.  Initial gap 0.209793104 was detected between contact element      
+ 117331 and target element 117445.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 2.85033148 has been detected between contact        
+ element 117321 and target element 117430.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 38 and contact element type 37 has been set up.  The       
+ companion pair has real constant set ID 37.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.749   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 22).                                                                    
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 31.043    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Min.  Initial gap 0.580325112 was detected between contact element      
+ 117392 and target element 117270.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.15390125 has been detected between contact        
+ element 117378 and target element 117266.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 39 and contact element type 39 has been set up.  The       
+ companion pair has real constant set ID 40.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 27.286    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 117497 and target element 117645.                               
+  
+ Max.  Geometric gap 2.65537387 has been detected between contact        
+ element 117481 and target element 117679.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 40 and contact element type 39 has been set up.  The       
+ companion pair has real constant set ID 39.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.750   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 24).                                                                    
+ Average contact surface length                27.979    
+ Average contact pair depth                    13.676    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.4191    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Max.  Initial penetration 2.368831426E-14 was detected between contact  
+ element 117564 and target element 117465.                               
+  
+ Max.  Geometric gap 3.14567483 has been detected between contact        
+ element 117513 and target element 117456.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 41 and contact element type 41 has been set up.  The       
+ companion pair has real constant set ID 42.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                48.240    
+ Average contact pair depth                    36.038    
+ Average target surface length                 25.667    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.0095    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 117720 and target element 117850.                               
+  
+ Max.  Geometric gap 2.65537383 has been detected between contact        
+ element 117710 and target element 117870.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 42 and contact element type 41 has been set up.  The       
+ companion pair has real constant set ID 41.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.751   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 26).                                                                    
+ Average contact surface length                26.195    
+ Average contact pair depth                    14.748    
+ Average target surface length                 47.866    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6870    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Max.  Initial penetration 1.940836967E-14 was detected between contact  
+ element 117756 and target element 117707.                               
+  
+ Max.  Geometric gap 2.01300076 has been detected between contact        
+ element 117736 and target element 117709.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 43 and contact element type 43 has been set up.  The       
+ companion pair has real constant set ID 44.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 29.057    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 117906 and target element 118031.                               
+  
+ Max.  Geometric gap 2.65537385 has been detected between contact        
+ element 117905 and target element 118076.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 44 and contact element type 43 has been set up.  The       
+ companion pair has real constant set ID 43.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.752   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 28).                                                                    
+ Average contact surface length                31.001    
+ Average contact pair depth                    12.778    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.1945    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.753   TIME= 08:01:37
+ Max.  Initial penetration 8.106322822E-15 was detected between contact  
+ element 117977 and target element 117889.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 117936 and target element 117899.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.753   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 45 and contact element type 45 has been set up.  The       
+ companion pair has real constant set ID 46.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.753   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 13).                                                                    
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 30.790    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.753   TIME= 08:01:37
+ Min.  Initial gap 0.474770395 was detected between contact element      
+ 118128 and target element 118289.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.7699347 has been detected between contact element 
+ 118126 and target element 118297.                                       
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ *WARNING*: The detected geometric gap/penetration is close to the pair  
+ based pinball.  Please verify the pinball radius carefully.             
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.753   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 46 and contact element type 45 has been set up.  The       
+ companion pair has real constant set ID 45.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.754   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.049    
+ Average contact pair depth                    20.338    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.0845    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.754   TIME= 08:01:37
+ Min.  Initial gap 0.210029965 was detected between contact element      
+ 118181 and target element 118116.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 3.88720982 has been detected between contact        
+ element 118173 and target element 118092.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.754   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 47 and contact element type 47 has been set up.  The       
+ companion pair has real constant set ID 48.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.754   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 15).                                                                    
+ Average contact surface length                27.465    
+ Average contact pair depth                    14.021    
+ Average target surface length                 52.142    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.5052    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Max.  Initial penetration 2.066448194E-14 was detected between contact  
+ element 118441 and target element 118518.                               
+  
+ Max.  Geometric gap 3.15322053 has been detected between contact        
+ element 118392 and target element 118512.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 48 and contact element type 47 has been set up.  The       
+ companion pair has real constant set ID 47.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.940    
+ Average contact pair depth                    35.243    
+ Average target surface length                 26.778    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8107    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Max.  Initial penetration 7.188416662E-15 was detected between contact  
+ element 118479 and target element 118340.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 49 and contact element type 49 has been set up.  The       
+ companion pair has real constant set ID 50.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.755   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 17).                                                                    
+ Average contact surface length                26.290    
+ Average contact pair depth                    14.681    
+ Average target surface length                 48.968    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6701    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Max.  Initial penetration 1.992629348E-14 was detected between contact  
+ element 118633 and target element 118731.                               
+  
+ Max.  Geometric gap 2.01300075 has been detected between contact        
+ element 118615 and target element 118734.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 50 and contact element type 49 has been set up.  The       
+ companion pair has real constant set ID 49.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                49.592    
+ Average contact pair depth                    36.643    
+ Average target surface length                 25.761    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.1607    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Max.  Initial penetration 1.72683111E-14 was detected between contact   
+ element 118684 and target element 118561.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 51 and contact element type 51 has been set up.  The       
+ companion pair has real constant set ID 52.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.756   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 19).                                                                    
+ Average contact surface length                31.011    
+ Average contact pair depth                    12.825    
+ Average target surface length                 52.012    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.2063    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Max.  Initial penetration 1.528235631E-14 was detected between contact  
+ element 118848 and target element 118922.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 118810 and target element 118935.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 52 and contact element type 51 has been set up.  The       
+ companion pair has real constant set ID 51.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.834    
+ Average contact pair depth                    35.238    
+ Average target surface length                 29.072    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.8094    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Max.  Initial penetration 3.552713679E-15 was detected between contact  
+ element 118890 and target element 118782.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 53 and contact element type 53 has been set up.  The       
+ companion pair has real constant set ID 54.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.757   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                31.335    
+ Average contact pair depth                    20.777    
+ Average target surface length                 24.845    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  5.1942    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Min.  Initial gap 0.209793104 was detected between contact element      
+ 119033 and target element 119147.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 2.85033148 has been detected between contact        
+ element 119023 and target element 119132.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 54 and contact element type 53 has been set up.  The       
+ companion pair has real constant set ID 53.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 22).                                                                    
+ Average contact surface length                25.976    
+ Average contact pair depth                    19.106    
+ Average target surface length                 31.043    
+ Default pinball region factor PINB           0.25000    
+ *WARNING*: The default pinball radius may be too small to capture       
+ contacting zone under small sliding assumption.  Redefine the pinball   
+ radius if necessary.                                                    
+ The resulting pinball region                  4.7766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Min.  Initial gap 0.580325112 was detected between contact element      
+ 119094 and target element 118972.                                       
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.15390125 has been detected between contact        
+ element 119080 and target element 118968.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 55 and contact element type 55 has been set up.  The       
+ companion pair has real constant set ID 56.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.758   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 27.286    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.759   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 119199 and target element 119347.                               
+  
+ Max.  Geometric gap 2.65537387 has been detected between contact        
+ element 119183 and target element 119381.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.759   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 56 and contact element type 55 has been set up.  The       
+ companion pair has real constant set ID 55.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.759   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 24).                                                                    
+ Average contact surface length                27.979    
+ Average contact pair depth                    13.676    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.4191    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.759   TIME= 08:01:37
+ Max.  Initial penetration 2.368831426E-14 was detected between contact  
+ element 119266 and target element 119167.                               
+  
+ Max.  Geometric gap 3.14567483 has been detected between contact        
+ element 119215 and target element 119158.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.759   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 57 and contact element type 57 has been set up.  The       
+ companion pair has real constant set ID 58.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                48.240    
+ Average contact pair depth                    36.038    
+ Average target surface length                 25.667    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  9.0095    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 119422 and target element 119552.                               
+  
+ Max.  Geometric gap 2.65537383 has been detected between contact        
+ element 119412 and target element 119572.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 58 and contact element type 57 has been set up.  The       
+ companion pair has real constant set ID 57.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 26).                                                                    
+ Average contact surface length                26.195    
+ Average contact pair depth                    14.748    
+ Average target surface length                 47.866    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.6870    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Max.  Initial penetration 1.940836967E-14 was detected between contact  
+ element 119458 and target element 119409.                               
+  
+ Max.  Geometric gap 2.01300076 has been detected between contact        
+ element 119438 and target element 119411.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.760   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 59 and contact element type 59 has been set up.  The       
+ companion pair has real constant set ID 60.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.761   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length                52.122    
+ Average contact pair depth                    34.706    
+ Average target surface length                 29.057    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  8.6766    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.761   TIME= 08:01:37
+ Max.  Initial penetration 7.105427358E-15 was detected between contact  
+ element 119608 and target element 119733.                               
+  
+ Max.  Geometric gap 2.65537385 has been detected between contact        
+ element 119607 and target element 119778.                               
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.761   TIME= 08:01:37
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 60 and contact element type 59 has been set up.  The       
+ companion pair has real constant set ID 59.  Both pairs should have     
+ the same behavior.                                                      
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            ELAPSED TIME =       8.761   TIME= 08:01:37
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ MPC will be built internally to handle bonded contact.
+ *WARNING*: Most likely no MPC equations (or Lagrange multiliers) will   
+ be built due to overlapping with other pairs (i.e.  Real constant set   
+ 28).                                                                    
+ Average contact surface length                31.001    
+ Average contact pair depth                    12.778    
+ Average target surface length                 51.431    
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                  3.1945    
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            ELAPSED TIME =       8.761   TIME= 08:01:37
+ Max.  Initial penetration 8.106322822E-15 was detected between contact  
+ element 119679 and target element 119591.                               
+  
+ Max.  Geometric gap 2.01796349 has been detected between contact        
+ element 119638 and target element 119601.                               
+ *WARNING*: The geometric gap/penetration may be too large.  Increase    
+ pinball radius if it is a true geometric gap/penetration.  Decrease     
+ pinball if it is a false one.                                           
+ ****************************************
+  
+
+ *** NOTE ***                            ELAPSED TIME =       8.762   TIME= 08:01:37
+ Force-distributed-surface identified by real constant set 63 and        
+ contact element type 63 has been set up.  The pilot node 28304 is used  
+ to apply the force.  Internal MPC will be built.                        
+ The used degrees of freedom set is  UX   UY   UZ   ROTX ROTY ROTZ
+ Please verify constraints (including rotational degrees of freedom)
+  on the pilot node by yourself.
+ ****************************************
+  
+
+ *** WARNING ***                         ELAPSED TIME =       8.762   TIME= 08:01:37
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+ The reasons for possible overconstraint are:                            
+
+ *** WARNING ***                         ELAPSED TIME =       8.762   TIME= 08:01:37
+ Certain contact elements (for example 116306 & 119710) overlap with     
+ other.                                                                  
+
+ *** WARNING ***                         ELAPSED TIME =       8.762   TIME= 08:01:37
+ Certain contact pairs (for example 60 & 28) overlap with other.         
+ ****************************************
+  
+  
+
+ *** NOTE ***                            ELAPSED TIME =       9.004   TIME= 08:01:37
+ Internal nodes from 28449 to 28449 are created.                         
+ 1 internal nodes are used for handling degrees of freedom on pilot      
+ nodes of rigid target surfaces.                                         
+
+  
+  
+     D I S T R I B U T E D   D O M A I N   D E C O M P O S E R
+  
+  ...Number of elements: 103428
+  ...Number of nodes:    28449
+  ...Decompose to 4 CPU domains
+  ...Element load balance ratio =     1.099
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  1.0000    
+   AUTOMATIC TIME STEPPING . . . . . . . . . . . .    ON
+      INITIAL NUMBER OF SUBSTEPS . . . . . . . . .    20
+      MAXIMUM NUMBER OF SUBSTEPS . . . . . . . . .   100
+      MINIMUM NUMBER OF SUBSTEPS . . . . . . . . .    10
+   MAXIMUM NUMBER OF EQUILIBRIUM ITERATIONS. . . .    15
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   STRESS-STIFFENING . . . . . . . . . . . . . . .    ON
+   TERMINATE ANALYSIS IF NOT CONVERGED . . . . . .YES (EXIT)  
+   CONVERGENCE CONTROLS. . . . . . . . . . . . . .USE DEFAULTS
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+ MAXIMUM NUMBER OF EQUILIBRIUM ITERATIONS HAS BEEN MODIFIED              
+  TO BE, NEQIT = 26, BY SOLUTION CONTROL LOGIC.                          
+
+
+ *** WARNING ***                         ELAPSED TIME =      12.228   TIME= 08:01:41
+ Multiple constraints have been applied on degree of freedom 1 of        
+ contact node 824 (may be more nodes).  The program will remove certain  
+ internal MPCs.  Please check the model carefully.                       
+
+ *** WARNING ***                         ELAPSED TIME =      12.229   TIME= 08:01:41
+ Multiple constraints have been applied on degree of freedom 1 of        
+ contact node 1677 (may be more nodes).  The program will remove         
+ certain internal MPCs.  Please check the model carefully.               
+
+ *** NOTE ***                            ELAPSED TIME =      12.621   TIME= 08:01:41
+ The PCG solver has automatically set the level of difficulty for this   
+ model to 3.                                                             
+
+
+                         ***********  PRECISE MASS SUMMARY  ***********
+
+   TOTAL RIGID BODY MASS MATRIX ABOUT ORIGIN
+               Translational mass               |   Coupled translational/rotational mass
+         3.2046        0.0000        0.0000     |     0.0000        463.37       -1703.8    
+         0.0000        3.2046        0.0000     |    -463.37        0.0000        2038.0    
+         0.0000        0.0000        3.2046     |     1703.8       -2038.0        0.0000    
+     ------------------------------------------ | ------------------------------------------
+                                                |         Rotational mass (inertia)
+                                                |    0.39109E+07  -0.10070E+07  -0.62665E+06
+                                                |   -0.10070E+07   0.42004E+07  -0.26030E+06
+                                                |   -0.62665E+06  -0.26030E+06   0.33715E+07
+
+   TOTAL MASS =  3.2046    
+     The mass principal axes coincide with the global Cartesian axes
+
+   CENTER OF MASS (X,Y,Z)=    635.95        531.68        144.60    
+
+   TOTAL INERTIA ABOUT CENTER OF MASS
+        0.29380E+07    76524.      -0.33196E+06
+         76524.       0.28373E+07   -13932.    
+       -0.33196E+06   -13932.       0.11696E+07
+
+   PRINCIPAL INERTIAS =   0.30297E+07   0.28059E+07   0.11093E+07
+   ORIENTATION VECTORS OF THE INERTIA PRINCIPAL AXES IN GLOBAL CARTESIAN
+     ( 0.912, 0.375,-0.166) (-0.369, 0.927, 0.067) ( 0.179, 0.000, 0.984) 
+
+
+  *** MASS SUMMARY BY ELEMENT TYPE ***
+
+  TYPE      MASS
+     1  0.103679    
+     2   2.10355    
+     3  0.297891    
+     4  0.297891    
+     5  0.297891    
+     6  0.103679    
+
+ Range of element maximum matrix coefficients in global coordinates
+ Maximum = 107201369 at element 83803.                                   
+ Minimum = 1.895365104E-03 at element 129401.                            
+
+ *** WARNING ***                         ELAPSED TIME =      24.242   TIME= 08:01:53
+ Coefficient ratio exceeds 1.0e8 - Check results.                        
+
+   *** ELEMENT MATRIX FORMULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      1961  SOLID185          1.0793   0.000550363
+        2     76526  SOLID185         27.4276   0.000358408
+        3      1120  SOLID185          0.5227   0.000466706
+        4      1120  SOLID185          0.5860   0.000523243
+        5      1120  SOLID185          0.5277   0.000471139
+        6      1961  SOLID185          1.4880   0.000758796
+        7      1027  CONTA174          0.1610   0.000156809
+        8      1027  TARGE170          0.0018   0.000001723
+        9       986  CONTA174          0.4530   0.000459470
+       10       986  TARGE170          0.0012   0.000001203
+       11       423  CONTA174          0.1091   0.000257922
+       12       423  TARGE170          0.0028   0.000006626
+       13       108  CONTA174          0.1008   0.000933361
+       14       108  TARGE170          0.0005   0.000004509
+       15       120  CONTA174          0.0350   0.000291998
+       16       120  TARGE170          0.0007   0.000005905
+       17        98  CONTA174          0.0521   0.000531358
+       18        98  TARGE170          0.0006   0.000005696
+       19       103  CONTA174          0.0335   0.000324943
+       20       103  TARGE170          0.0006   0.000005756
+       21       106  CONTA174          0.0608   0.000573569
+       22       106  TARGE170          0.0007   0.000006869
+       23       117  CONTA174          0.0918   0.000784540
+       24       117  TARGE170          0.0008   0.000006890
+       25        95  CONTA174          0.1289   0.001356917
+       26        95  TARGE170          0.0004   0.000004172
+       27       104  CONTA174          0.0666   0.000640376
+       28       104  TARGE170          0.0008   0.000007830
+       29       108  CONTA174          0.0394   0.000364721
+       30       108  TARGE170          0.0004   0.000003600
+       31       120  CONTA174          0.0294   0.000245159
+       32       120  TARGE170          0.0006   0.000004992
+       33        98  CONTA174          0.0270   0.000275734
+       34        98  TARGE170          0.0005   0.000005076
+       35       103  CONTA174          0.0354   0.000343880
+       36       103  TARGE170          0.0005   0.000005072
+       37       106  CONTA174          0.1349   0.001272810
+       38       106  TARGE170          0.0005   0.000004739
+       39       117  CONTA174          0.0642   0.000549096
+       40       117  TARGE170          0.0007   0.000005775
+       41        95  CONTA174          0.0606   0.000638129
+       42        95  TARGE170          0.0004   0.000004328
+       43       104  CONTA174          0.1421   0.001366223
+       44       104  TARGE170          0.0007   0.000006691
+       45       108  CONTA174          0.0751   0.000695290
+       46       108  TARGE170          0.0004   0.000003242
+       47       120  CONTA174          0.0293   0.000244133
+       48       120  TARGE170          0.0005   0.000004514
+       49        98  CONTA174          0.0329   0.000335331
+       50        98  TARGE170          0.0004   0.000004316
+       51       103  CONTA174          0.0226   0.000219483
+       52       103  TARGE170          0.0005   0.000004595
+       53       106  CONTA174          0.0569   0.000536512
+       54       106  TARGE170          0.0004   0.000004075
+       55       117  CONTA174          0.0691   0.000590568
+       56       117  TARGE170          0.0006   0.000005028
+       57        95  CONTA174          0.0297   0.000312199
+       58        95  TARGE170          0.0028   0.000028948
+       59       104  CONTA174          0.0736   0.000707325
+       60       104  TARGE170          0.0006   0.000005557
+       61      4812   SURF154          1.2776   0.000265505
+       62      2082   SURF154          0.4857   0.000233306
+       63       398  CONTA174          0.0123   0.000030914
+       64         1  TARGE170          0.0000   0.000015500
+       65      2205   SURF154          0.3511   0.000159233
+       66       144  COMBIN14          0.0143   0.000099086
+ Elapsed Time at end of element matrix formulation = 24.2432386.         
+
+ ALL CURRENT MAPDL DATA WRITTEN TO FILE NAME= file.rdb
+  FOR POSSIBLE RESUME FROM THIS POINT
+     FORCE CONVERGENCE VALUE  =  0.4354      CRITERION=  0.2177E-02
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3493E-02
+ Iteration=     5 Ratio=  1.530271E-02 Limit=  1.000000E-08 Wall=     0.1
+ Iteration=    40 Ratio=  7.227153E-04 Limit=  1.000000E-08 Wall=     1.7
+ Iteration=    85 Ratio=  2.396529E-06 Limit=  1.000000E-08 Wall=     3.7
+
+ DISTRIBUTED PCG SOLVER SOLUTION CONVERGED
+
+ DISTRIBUTED PCG SOLVER SOLUTION STATISTICS
+
+   NUMBER OF ITERATIONS=         144
+   NUMBER OF EQUATIONS =       85353
+   CALCULATED NORM     = 0.96420E-08
+   SPECIFIED TOLERANCE = 0.10000E-07
+   TOTAL CPU TIME (sec)=        6.03
+   TOTAL WALL TIME(sec)=        6.94
+   TOTAL MEMORY (GB)   =        0.04
+
+     DISP CONVERGENCE VALUE   =  0.9075      CRITERION=  0.4537E-01
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.9075    
+     DISP CONVERGENCE VALUE   =  0.4537E-01  CRITERION=  0.4537E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =  0.5000E-01 SCALED MAX DOF INC = -0.4537E-01
+     FORCE CONVERGENCE VALUE  =   133.0      CRITERION=   6.784    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=   9748.     <<< CONVERGED
+    EQUIL ITER   2 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.8622    
+     DISP CONVERGENCE VALUE   =  0.8622      CRITERION=  0.4538E-01
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.8622    
+     FORCE CONVERGENCE VALUE  =  0.1729E+05  CRITERION=   490.1    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2248E+06 <<< CONVERGED
+    EQUIL ITER   3 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.3266E-03
+     DISP CONVERGENCE VALUE   =  0.3266E-03  CRITERION=  0.4538E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.3266E-03
+     FORCE CONVERGENCE VALUE  =  0.5010E-01  CRITERION=   140.9     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1963E+06 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   3
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      1961  SOLID185          1.7364   0.000885482
+        2     76526  SOLID185         68.0691   0.000889490
+        3      1120  SOLID185          1.1983   0.001069928
+        4      1120  SOLID185          0.9964   0.000889662
+        5      1120  SOLID185          0.9169   0.000818680
+        6      1961  SOLID185          2.8430   0.001449758
+        7       900  CONTA174          0.1251   0.000139015
+        9       862  CONTA174          0.4333   0.000502663
+       11       423  CONTA174          0.2231   0.000527521
+       13       108  CONTA174          0.2713   0.002512320
+       15       120  CONTA174          0.0641   0.000533801
+       17        98  CONTA174          0.0489   0.000499095
+       19       103  CONTA174          0.0468   0.000454155
+       21       106  CONTA174          0.2611   0.002463647
+       23       117  CONTA174          0.1464   0.001251435
+       25        95  CONTA174          0.3623   0.003813568
+       27       104  CONTA174          0.0983   0.000945222
+       29       108  CONTA174          0.1739   0.001609976
+       31       120  CONTA174          0.0332   0.000276272
+       33        98  CONTA174          0.1086   0.001107915
+       35       103  CONTA174          0.0274   0.000265788
+       37       106  CONTA174          0.3110   0.002933758
+       39       117  CONTA174          0.0704   0.000602067
+       41        95  CONTA174          0.1532   0.001612235
+       43       104  CONTA174          0.2189   0.002104731
+       45       108  CONTA174          0.1538   0.001423617
+       47       120  CONTA174          0.0782   0.000651966
+       49        98  CONTA174          0.0861   0.000878631
+       51       103  CONTA174          0.0333   0.000323207
+       53       106  CONTA174          0.1788   0.001686369
+       55       117  CONTA174          0.2352   0.002010546
+       57        95  CONTA174          0.5103   0.005371256
+       59       104  CONTA174          0.1286   0.001236197
+       61      4812   SURF154          1.4020   0.000291356
+       62      2082   SURF154          0.6209   0.000298216
+       63       398  CONTA174          0.0012   0.000002898
+       65      2205   SURF154          0.6513   0.000295363
+       66       144  COMBIN14          0.0056   0.000038836
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      1961  SOLID185          0.0560   0.000028548
+        2     76526  SOLID185          1.6099   0.000021037
+        3      1120  SOLID185          0.0308   0.000027508
+        4      1120  SOLID185          0.0300   0.000026812
+        5      1120  SOLID185          0.0313   0.000027909
+        6      1961  SOLID185          0.0591   0.000030117
+        7       900  CONTA174          0.0031   0.000003418
+        9       862  CONTA174          0.0039   0.000004481
+       11       423  CONTA174          0.0020   0.000004826
+       13       108  CONTA174          0.0006   0.000005770
+       15       120  CONTA174          0.0005   0.000003811
+       17        98  CONTA174          0.0003   0.000003546
+       19       103  CONTA174          0.0003   0.000003373
+       21       106  CONTA174          0.0006   0.000005600
+       23       117  CONTA174          0.0007   0.000005566
+       25        95  CONTA174          0.0006   0.000006073
+       27       104  CONTA174          0.0006   0.000005885
+       29       108  CONTA174          0.0006   0.000005563
+       31       120  CONTA174          0.0006   0.000005209
+       33        98  CONTA174          0.0003   0.000003527
+       35       103  CONTA174          0.0003   0.000003121
+       37       106  CONTA174          0.0008   0.000007790
+       39       117  CONTA174          0.0005   0.000004073
+       41        95  CONTA174          0.0004   0.000004634
+       43       104  CONTA174          0.0005   0.000004696
+       45       108  CONTA174          0.0005   0.000005052
+       47       120  CONTA174          0.0004   0.000003649
+       49        98  CONTA174          0.0003   0.000003146
+       51       103  CONTA174          0.0003   0.000002730
+       53       106  CONTA174          0.0006   0.000005508
+       55       117  CONTA174          0.0006   0.000005309
+       57        95  CONTA174          0.0004   0.000004509
+       59       104  CONTA174          0.0004   0.000003862
+       61      4812   SURF154          0.0207   0.000004297
+       62      2082   SURF154          0.0089   0.000004292
+       63       398  CONTA174          0.0000   0.000000000
+       65      2205   SURF154          0.0115   0.000005207
+       66       144  COMBIN14          0.0023   0.000015681
+ *** LOAD STEP     1   SUBSTEP     1  COMPLETED.    CUM ITER =      3
+ *** TIME =  0.500000E-01     TIME INC =  0.500000E-01
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.50000E-01  UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.3832E+05  CRITERION=   1086.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.4666E+06
+     DISP CONVERGENCE VALUE   =  0.7041E-03  CRITERION=  0.4538E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.7041E-03
+     DISP CONVERGENCE VALUE   =  0.7041E-03  CRITERION=  0.4538E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.7041E-03
+     FORCE CONVERGENCE VALUE  =  0.2297      CRITERION=   281.8     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3926E+06 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     2  COMPLETED.    CUM ITER =      4
+ *** TIME =  0.100000         TIME INC =  0.500000E-01
+ *** AUTO TIME STEP:  NEXT TIME INC = 0.75000E-01  INCREASED (FACTOR = 1.5000)
+
+     FORCE CONVERGENCE VALUE  =  0.7183E+05  CRITERION=   2033.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.8397E+06
+     DISP CONVERGENCE VALUE   =  0.1317E-02  CRITERION=  0.6808E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1317E-02
+     DISP CONVERGENCE VALUE   =  0.1317E-02  CRITERION=  0.6808E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1317E-02
+     FORCE CONVERGENCE VALUE  =  0.7451      CRITERION=   493.3     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.6871E+06 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     3  COMPLETED.    CUM ITER =      5
+ *** TIME =  0.175000         TIME INC =  0.750000E-01
+ *** AUTO TIME STEP:  NEXT TIME INC = 0.10000      INCREASED (FACTOR = 1.3333)
+
+     FORCE CONVERGENCE VALUE  =  0.1340E+06  CRITERION=   3802.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1433E+07
+     DISP CONVERGENCE VALUE   =  0.2461E-02  CRITERION=  0.9077E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2461E-02
+     DISP CONVERGENCE VALUE   =  0.2461E-02  CRITERION=  0.9077E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2461E-02
+     FORCE CONVERGENCE VALUE  =   2.203      CRITERION=   775.6     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1080E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     4  COMPLETED.    CUM ITER =      6
+ *** TIME =  0.275000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1532E+06  CRITERION=   4319.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1794E+07
+     DISP CONVERGENCE VALUE   =  0.2811E-02  CRITERION=  0.9077E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2811E-02
+     DISP CONVERGENCE VALUE   =  0.2811E-02  CRITERION=  0.9077E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2811E-02
+     FORCE CONVERGENCE VALUE  =   3.456      CRITERION=   1058.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1473E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     5  COMPLETED.    CUM ITER =      7
+ *** TIME =  0.375000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1531E+06  CRITERION=   4293.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2086E+07
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2812E-02
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2812E-02
+     FORCE CONVERGENCE VALUE  =   4.362      CRITERION=   1341.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.1865E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     6  COMPLETED.    CUM ITER =      8
+ *** TIME =  0.475000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1531E+06  CRITERION=   4281.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2407E+07
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2812E-02
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2812E-02
+     FORCE CONVERGENCE VALUE  =   5.275      CRITERION=   1625.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2258E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     7  COMPLETED.    CUM ITER =      9
+ *** TIME =  0.575000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1530E+06  CRITERION=   4283.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2746E+07
+     DISP CONVERGENCE VALUE   =  0.2811E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2811E-02
+     DISP CONVERGENCE VALUE   =  0.2811E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2811E-02
+     FORCE CONVERGENCE VALUE  =   6.186      CRITERION=   1909.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.2651E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     8  COMPLETED.    CUM ITER =     10
+ *** TIME =  0.675000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1530E+06  CRITERION=   4300.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3099E+07
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2812E-02
+     DISP CONVERGENCE VALUE   =  0.2812E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2812E-02
+     FORCE CONVERGENCE VALUE  =   7.104      CRITERION=   2193.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3044E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP     9  COMPLETED.    CUM ITER =     11
+ *** TIME =  0.775000         TIME INC =  0.100000    
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.10000      UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.1530E+06  CRITERION=   4330.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3460E+07
+     DISP CONVERGENCE VALUE   =  0.2809E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2809E-02
+     DISP CONVERGENCE VALUE   =  0.2809E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2809E-02
+     FORCE CONVERGENCE VALUE  =   8.013      CRITERION=   2478.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3438E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP    10  COMPLETED.    CUM ITER =     12
+ *** TIME =  0.875000         TIME INC =  0.100000    
+ *** AUTO TIME STEP:  NEXT TIME INC = 0.62500E-01  DECREASED (FACTOR = 0.6250)
+
+     FORCE CONVERGENCE VALUE  =  0.7766E+05  CRITERION=   2824.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3628E+07
+     DISP CONVERGENCE VALUE   =  0.1433E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1433E-02
+     DISP CONVERGENCE VALUE   =  0.1433E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1433E-02
+     FORCE CONVERGENCE VALUE  =   4.549      CRITERION=   2656.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3684E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP    11  COMPLETED.    CUM ITER =     13
+ *** TIME =  0.937500         TIME INC =  0.625000E-01
+ *** AUTO STEP TIME:  NEXT TIME INC = 0.62500E-01  UNCHANGED
+
+     FORCE CONVERGENCE VALUE  =  0.5973E+05  CRITERION=   2744.    
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3874E+07
+     DISP CONVERGENCE VALUE   =  0.1097E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1097E-02
+     DISP CONVERGENCE VALUE   =  0.1097E-02  CRITERION=  0.9078E-01 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1097E-02
+     FORCE CONVERGENCE VALUE  =   3.458      CRITERION=   2835.     <<< CONVERGED
+     MOMENT CONVERGENCE VALUE =   0.000      CRITERION=  0.3929E+07 <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
+ *** LOAD STEP     1   SUBSTEP    12  COMPLETED.    CUM ITER =     14
+ *** TIME =   1.00000         TIME INC =  0.625000E-01
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        0.562 MB WRITTEN ON ELEMENT MATRIX FILE: file0.emat
+      123.438 MB WRITTEN ON ELEMENT SAVED DATA FILE: file0.esav
+      158.812 MB WRITTEN ON RESULTS FILE: file0.rst
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 1 *************
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =       701.214
+
+
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.194781746    
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _PCGITER  FROM  ACTI  ITEM=SOLU CGIT  VALUE=  169.000000    
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   08:13:10  DEC 14, 2026 Elapsed Time=    701.224
+
+ ana--Static Structural (A5)                                                   
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            ELAPSED TIME =     701.226   TIME= 08:13:10
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =       701.233
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.194786917    
+
+ PARAMETER _PREPTIME =    0.9173253000    
+
+ PARAMETER _SOLVTIME =     694.6448605    
+
+ PARAMETER _POSTTIME =    0.1861440000E-01
+
+ PARAMETER _TOTALTIM =     695.5808002    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.09933695    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE=  16.3351595    
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  2.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  82318.0000    
+
+ *GET  _SOL_END_TIME  FROM  ACTI  ITEM=SET  TIME  VALUE=  1.00000000    
+
+ *IF  _sol_end_time  ( =   1.00000     )  EQ  
+      1.000000  ( =   1.00000     )  THEN    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+
+ *ENDIF
+ --- Total number of nodes = 28448
+ --- Total number of elements = 103428
+ --- Element load balance ratio = 1.09933695
+ --- Time to combine distributed files = 16.3351595
+ --- Sparse memory mode = 2
+ --- Number of DOF = 82318
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=         10
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
+ *** WARNING ***                         ELAPSED TIME =     711.752   TIME= 08:13:20
+ During this session the elapsed time exceeds the CPU time by 102%.      
+ This often indicates either a lack of physical memory (RAM) required    
+ to efficiently handle this simulation or a particularly slow hard       
+ drive configuration.  This simulation can be expected to run faster on  
+ identical hardware if additional RAM or a faster hard drive             
+ configuration is made available.  For more details, please see the      
+ Mechanical APDL Performance Guide which is part of the Ansys Help       
+ system.                                                                 
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2026 R1            Build: 26.1       Update: UP20260202   Platform: WINDOWS x64 
+Date Run: 12/14/2026   Time: 08:13     Process ID: 40700
+Operating System: Windows 11  (Build: 26100)
+
+Processor Model: 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   16
+Number of physical cores available      :    8
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0                      kartik   F:\railway_stress\_ProjectScratch\Scr716D
+     1                      kartik   F:\railway_stress\_ProjectScratch\Scr716D
+     2                      kartik   F:\railway_stress\_ProjectScratch\Scr716D
+     3                      kartik   F:\railway_stress\_ProjectScratch\Scr716D
+ 
+Latency time from master to core     1 =    2.971 microseconds
+Latency time from master to core     2 =    5.752 microseconds
+Latency time from master to core     3 =    3.813 microseconds
+ 
+Communication speed from master to core     1 =  3746.28 MB/sec
+Communication speed from master to core     2 =  4354.48 MB/sec
+Communication speed from master to core     3 =  3471.08 MB/sec
+
+Total CPU time for main thread                    :      351.4 seconds
+Total CPU time summed for all threads             :      364.0 seconds
+
+Elapsed time spent obtaining a license            :        0.7 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.9 seconds
+Elapsed time spent solution - preprocessing       :        3.4 seconds
+Elapsed time spent computing solution             :      673.4 seconds
+   Elapsed time in element formation & assembly   :      301.7 seconds
+   Elapsed time in equation solver                :       92.7 seconds
+   Elapsed time in element result calculations    :      174.8 seconds
+Elapsed time spent solution - postprocessing      :       16.3 seconds
+Elapsed time spent post-processing model (/POST1) :        0.0 seconds
+ 
+Equation solver used                              :            PCG (unsymmetric)
+PCG equation solver computational rate            :        1.1 Gflops
+
+Sum of disk space used on all processes           :     1856.7 MB
+
+Sum of memory used on all processes               :      536.0 MB
+Sum of memory allocated on all processes          :     2976.0 MB
+Physical memory available                         :         32 GB
+Total amount of I/O written to disk               :       22.6 GB
+Total amount of I/O read from disk                :       47.6 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2026 R1         Build 26.1         UP20260202    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)     86 MB     Max Scratch Used(Master)    120 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)   143 MB |
+ |  Sum Database Used(All)        89 MB     Sum Scratch Used(All)       447 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =        364.016       Time  =  08:13:20          |
+ |        Elapsed Time (sec) =        711.752       Date  =  12/14/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

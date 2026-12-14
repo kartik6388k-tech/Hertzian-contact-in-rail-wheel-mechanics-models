@@ -1,0 +1,22 @@
+/COM,ANSYS RELEASE 2026 R1           BUILD 26.1      UP20260202       07:59:56
+
+ *** WARNING ***                         ELAPSED TIME =       7.546   TIME= 07:59:59
+ Maximum friction coefficient 0.3 is defined in the model.  Switch to    
+ the unsymmetric solver (NROP,UNSYM) instead if convergence difficulty   
+ is encountered.                                                         
+
+ *** WARNING ***                         ELAPSED TIME =       7.546   TIME= 07:59:59
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         ELAPSED TIME =       7.546   TIME= 07:59:59
+ Certain contact elements (for example 116306 & 119710) overlap with     
+ other.                                                                  
+
+ *** WARNING ***                         ELAPSED TIME =       7.547   TIME= 07:59:59
+ Certain contact pairs (for example 60 & 28) overlap with other.         
+
+ *** WARNING ***                         ELAPSED TIME =       7.808   TIME= 07:59:59
+ Multiple constraints have been applied on degree of freedom 1 of        
+ contact node 824 (may be more nodes).  The program will remove certain  
+ internal MPCs.  Please check the model carefully.                       
